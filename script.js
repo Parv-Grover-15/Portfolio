@@ -26,6 +26,7 @@ document.querySelectorAll('.tilt').forEach((card) => {
   });
 });
 
+
 // 4. SCROLL REVEAL: elements with class "reveal" fade in once when they appear
 const io = new IntersectionObserver((entries) => {
   entries.forEach((en) => { if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); } });

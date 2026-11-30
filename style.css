@@ -757,18 +757,70 @@ textarea {
 }
 
 /* 3D avatar box (replaces the photo box) */
-.avatar{aspect-ratio:4/5;background:var(--yellow);border:2px solid var(--black);border-radius:20px;position:relative;overflow:hidden}
-.avatar canvas{position:absolute;inset:0;width:100%!important;height:100%!important}
-@media(max-width:800px){.avatar{aspect-ratio:1/1}}
+.avatar {
+  aspect-ratio: 4/5;
+  background: var(--yellow);
+  border: 2px solid var(--black);
+  border-radius: 20px;
+  position: relative;
+  overflow: hidden
+}
+
+.avatar canvas {
+  position: absolute;
+  inset: 0;
+  width: 100% !important;
+  height: 100% !important
+}
+
+@media(max-width:800px) {
+  .avatar {
+    aspect-ratio: 1/1
+  }
+}
 
 /* Skills: 3 cards per row (2 on tablets, 1 on phones) */
-.skills { grid-template-columns: repeat(3, 1fr); }
-.skills .tilt { gap: 1rem; }   /* keeps the title and text from touching on long cards */
+.skills {
+  grid-template-columns: repeat(3, 1fr);
+}
 
-@media (max-width: 900px) { .skills { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 560px) { .skills { grid-template-columns: 1fr; } }
+.skills .tilt {
+  gap: 1rem;
+}
+
+
+
+/* keeps the title and text from touching on long cards */
+
+@media (max-width: 900px) {
+  .skills {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 560px) {
+  .skills {
+    grid-template-columns: 1fr;
+  }
+}
 
 /* Show project images in full, whatever their shape */
-.project-img:has(img) { aspect-ratio: auto; }          /* box takes the image's own shape */
-.project-img img { position: static; height: auto; object-fit: contain; }
-.project-img:has(img) span { display: none; }          /* hides the "Add image" label once an image exists */
+.project-img:has(img) {
+  aspect-ratio: auto;
+}
+
+/* box takes the image's own shape */
+.project-img img {
+  position: static;
+  height: auto;
+  object-fit: contain;
+}
+
+.project-img:has(img) span {
+  display: none;
+}
+
+/* hides the "Add image" label once an image exists */
+
+
+
