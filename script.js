@@ -14,18 +14,41 @@ document.querySelector('.hero').addEventListener('mousemove', (e) => {
 });
 
 // 3. CARD TILT: skills and project cards tilt toward the mouse on hover
+// document.querySelectorAll('.tilt').forEach((card) => {
+//   card.addEventListener('mousemove', (e) => {
+//     const r = card.getBoundingClientRect();
+//     card.style.setProperty('--ty', ((e.clientX - r.left) / r.width - 0.5) * 14 + 'deg');
+//     card.style.setProperty('--tx', (0.5 - (e.clientY - r.top) / r.height) * 14 + 'deg');
+//   });
+//   card.addEventListener('mouseleave', () => {          // reset when the mouse leaves
+//     card.style.setProperty('--tx', '0deg');
+//     card.style.setProperty('--ty', '0deg');
+//   });
+// });
+
+//or we can do this
 document.querySelectorAll('.tilt').forEach((card) => {
-  card.addEventListener('mousemove', (e) => {
-    const r = card.getBoundingClientRect();
-    card.style.setProperty('--ty', ((e.clientX - r.left) / r.width - 0.5) * 14 + 'deg');
-    card.style.setProperty('--tx', (0.5 - (e.clientY - r.top) / r.height) * 14 + 'deg');
+  
+
+  card.addEventListener('mouseenter', () => {
+    card.style.transition='transform 0.8s ease';
+    card.style.transform = 'scale(1.11)';
+    card.style.zIndex='1000';
+    // card.style.border='black';
+    // card.style.background='black';
+    
+    
   });
-  card.addEventListener('mouseleave', () => {          // reset when the mouse leaves
-    card.style.setProperty('--tx', '0deg');
-    card.style.setProperty('--ty', '0deg');
+
+  card.addEventListener('mouseleave', () => {
+    card.style.transition='transform 0.3s ease';
+    card.style.transform = 'scale(1)';
+    card.style.zIndex='';
+    // card.style.border='';
+    card.style.background='';
   });
 });
-
+  
 
 // 4. SCROLL REVEAL: elements with class "reveal" fade in once when they appear
 const io = new IntersectionObserver((entries) => {

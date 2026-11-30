@@ -343,12 +343,12 @@ ul {
 }
 
 .light {
-  background: var(--white);
-  color: var(--black)
+  background: var(--black);
+  color: var(--white)
 }
 
 .pink {
-  background: var(--pink);
+  background: var(--yellow);
   color: var(--black)
 }
 
@@ -527,12 +527,14 @@ h3 {
 
 .col {
   padding: 2rem;
-  border: 1px solid var(--white);
-  border-radius: 20px
+  border: 1px solid var(--black);
+  background-color: var(--yellow);
+  color: var(--black);
+  border-radius: 20px;
 }
 
 .col.me {
-  background: var(--green);
+  background: var(--yellow);
   color: var(--black);
   border-color: var(--green)
 }
