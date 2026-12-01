@@ -105,6 +105,12 @@
     new IntersectionObserver(function (entries) { visible = entries[0].isIntersecting; }).observe(box);
 
     // ---------- Animation loop ----------
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduceMotion) {
+        renderer.render(scene, camera);
+        return;
+    }
+
     const clock = new THREE.Clock();
     function animate() {
         requestAnimationFrame(animate);

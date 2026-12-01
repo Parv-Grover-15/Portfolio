@@ -13,39 +13,18 @@ document.querySelector('.hero').addEventListener('mousemove', (e) => {
   folder.style.setProperty('--rx', (6 - y * 16) + 'deg');
 });
 
-// 3. CARD TILT: skills and project cards tilt toward the mouse on hover
-// document.querySelectorAll('.tilt').forEach((card) => {
-//   card.addEventListener('mousemove', (e) => {
-//     const r = card.getBoundingClientRect();
-//     card.style.setProperty('--ty', ((e.clientX - r.left) / r.width - 0.5) * 14 + 'deg');
-//     card.style.setProperty('--tx', (0.5 - (e.clientY - r.top) / r.height) * 14 + 'deg');
-//   });
-//   card.addEventListener('mouseleave', () => {          // reset when the mouse leaves
-//     card.style.setProperty('--tx', '0deg');
-//     card.style.setProperty('--ty', '0deg');
-//   });
-// });
-
-//or we can do this
+// 3. CARD HIGHLIGHT: skills and project cards scale up slightly on hover
 document.querySelectorAll('.tilt').forEach((card) => {
-  
-
   card.addEventListener('mouseenter', () => {
-    card.style.transition='transform 0.8s ease';
-    card.style.transform = 'scale(1.11)';
-    card.style.zIndex='1000';
-    // card.style.border='black';
-    // card.style.background='black';
-    
-    
+    card.style.transition = 'transform 0.25s ease';
+    card.style.transform = 'scale(1.06)';
+    card.style.zIndex = '1000';
   });
 
   card.addEventListener('mouseleave', () => {
-    card.style.transition='transform 0.3s ease';
-    card.style.transform = 'scale(1)';
-    card.style.zIndex='';
-    // card.style.border='';
-    card.style.background='';
+    card.style.transition = 'transform 0.25s ease';
+    card.style.transform = '';
+    card.style.zIndex = '';
   });
 });
   
@@ -68,7 +47,7 @@ document.getElementById('form').addEventListener('submit', (e) => {
   const d = new FormData(e.target);
   const subject = encodeURIComponent('Project enquiry from ' + d.get('name'));
   const body = encodeURIComponent(d.get('message') + '\n\nReply to: ' + d.get('email'));
-  window.location.href = `mailto:you@example.com?subject=${subject}&body=${body}`;   // change the email
+  window.location.href = `mailto:parvgrover15@gmail.com?subject=${subject}&body=${body}`;
 });
 
 // 7. FOOTER YEAR

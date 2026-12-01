@@ -5,6 +5,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Parv Grover | Developer & Designer</title>
+  <meta name="description" content="Portfolio of Parv Grover — Web Developer, UI/UX Designer, and Graphic Designer based in India.">
+  <meta property="og:title" content="Parv Grover | Developer & Designer">
+  <meta property="og:description" content="Web Developer, UI/UX Designer, and Graphic Designer. View skills, selected work, and services.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23FFDC4D'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='Georgia,serif' font-style='italic' font-size='32' fill='%23000'%3EPG%3C/text%3E%3C/svg%3E">
   <!-- Fonts: Instrument Serif (big headings) + DM Sans (body text) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -27,11 +33,11 @@
   <!-- ================= 1. FRONT PAGE ================= -->
   <header class="hero" id="top">
 
-    <!-- Contact row (EDIT these four) -->
+    <!-- Contact row -->
     <ul class="hero-contact">
-      <li>parvgrover15@gmail.com</li>
-      <li><a href="https://github.com/Parv-Grover-15" target="_blank">https://github.com/Parv-Grover-15</a></li>
-      <li><a href="https://linkedin.com/in/parv-grover-372b9342b" target="_blank">linkedin.com/in/parv-grover-372b9342b</a></li>
+      <li><a href="mailto:parvgrover15@gmail.com">parvgrover15@gmail.com</a></li>
+      <li><a href="https://github.com/Parv-Grover-15" target="_blank" rel="noopener noreferrer">github.com/Parv-Grover-15</a></li>
+      <li><a href="https://linkedin.com/in/parv-grover-372b9342b" target="_blank" rel="noopener noreferrer">linkedin.com/in/parv-grover-372b9342b</a></li>
     </ul>
 
     <p class="hero-intro">Parv Grover’s<br></p>
@@ -41,14 +47,14 @@
       <div class="folder" id="folder">
 
         <!-- Back panel of the folder -->
-        <svg class="layer back" viewBox="0 0 600 480">
+        <svg class="layer back" viewBox="0 0 600 480" aria-hidden="true">
           <path d="M20 60Q20 30 50 30H215L265 70H550Q580 70 580 100V430Q580 460 550 460H50Q20 460 20 430Z"
             fill="#FFDC4D" />
           <path d="M48 98H552V440H48Z" fill="#000" />
         </svg>
 
         <!-- Tech logos: their lower half hides behind the front panel, so they look half outside -->
-        <div class="tiles">
+        <div class="tiles" aria-hidden="true">
           <div class="tile t1" style="--c:#ED7843"><svg viewBox="0 0 100 100">
               <path d="M12 8H88L81 84L50 94L19 84Z" fill="#fff" /><text x="50" y="68" text-anchor="middle"
                 font-size="52" font-weight="700" fill="#ED7843">5</text>
@@ -72,7 +78,7 @@
         </div>
 
         <!-- Front panel of the folder -->
-        <svg class="layer front" viewBox="0 0 600 480">
+        <svg class="layer front" viewBox="0 0 600 480" aria-hidden="true">
           <path d="M40 150Q40 130 70 130L560 118Q585 118 585 143V440Q585 465 555 465H70Q40 465 40 440Z"
             fill="#FFDC4D" />
         </svg>
@@ -110,7 +116,7 @@
     <section class="section dark" id="skills">
       <div class="wrap">
         <h2 class="reveal">Skills</h2>
-        <p class="lead reveal">The tools I use every day. Hover a tile to tilt it.</p>
+        <p class="lead reveal">The tools I use every day. Hover a tile to highlight it.</p>
         <div class="skills">
           <div class="tilt reveal" style="--c:#ED7843">
             <h3>Web development</h3>
@@ -143,17 +149,17 @@
     <!-- ================= 3. ABOUT ================= -->
     <section class="section light" id="about">
       <div class="wrap two">
-        <!-- Photo box: put your photo at images/me.jpg -->
+        <!-- 3D Developer Avatar -->
         <div class="avatar reveal" id="avatar" role="img" aria-label="3D developer avatar">
         </div>
         <div class="reveal">
           <h2>About me</h2>
-          <p class="lead">I am a CS student who loves to code, and build things.</p>
-          <p class="lead">I use AI to increase productivity and reduce time, not depends on the AI for the whole code.
+          <p class="lead">I am a CS student who loves to code and build things.</p>
+          <p class="lead">I use AI to boost productivity and save time, without relying on it to write the whole codebase.
           </p>
           <ul class="facts">
             <li><b>Based in</b> India</li>
-            <li><b>Education</b> Enrolled in CS with AI(In College)</li>
+            <li><b>Education</b> Enrolled in CS with AI (In College)</li>
             <li><b>Languages</b> English and Hindi</li>
           </ul>
         </div>
@@ -167,27 +173,26 @@
         <h2 class="reveal">Work</h2>
         <p class="lead reveal">Some selected projects.</p>
         <div class="works">
-          <a href="#" class="project tilt reveal" style="--c:#FFDC4D">
-            <div class="project-img"><img src="images/work-1.png" alt="" onerror="this.remove()"><span>Add image</span>
+          <article class="project tilt reveal" style="--c:#FFDC4D">
+            <div class="project-img"><img src="images/work-1.png" alt="50% off sale poster designed in Figma" loading="lazy" decoding="async"><span>Add image</span>
             </div>
-            <h3>Sale poster</h3>
-            <p>I created a sale poster that says 50% off , and main idea is to keep it simple. </p>
-            <p>Tool used :- Figma</p>
-          </a>
-          <a href="#" class="project tilt reveal" style="--c:#FF8EBA">
-            <div class="project-img"><img src="images/work-2.png" alt="" onerror="this.remove()"><span>Add image</span>
+            <h3>Sale Poster</h3>
+            <p>A minimalist 50% off promotional sale poster focused on clean visual hierarchy.</p>
+            <p>Tool: Figma</p>
+          </article>
+          <article class="project tilt reveal" style="--c:#FF8EBA">
+            <div class="project-img"><img src="images/work-2.png" alt="YouTube thumbnail for a smartphone review video" loading="lazy" decoding="async"><span>Add image</span>
             </div>
-            <h3>Youtube Thumbnail</h3>
-            <p>I created a youtube thumbnail that shows a tech youtuber, reviewing a smart phone.</p>
-            <p>Tool used :- Figma</p>
-          </a>
-          <a href="#" class="project tilt reveal" style="--c:#53B080">
-            <div class="project-img"><img src="images/work-3.png" alt="" onerror="this.remove()"><span>Add image</span>
+            <h3>YouTube Thumbnail</h3>
+            <p>A high-contrast YouTube thumbnail featuring a tech creator reviewing a smartphone.</p>
+            <p>Tool: Figma</p>
+          </article>
+          <a href="https://github.com/Parv-Grover-15/Portfolio" target="_blank" rel="noopener noreferrer" class="project tilt reveal" style="--c:#53B080">
+            <div class="project-img"><img src="images/work-3.png" alt="Screenshot of Parv Grover's portfolio website" loading="lazy" decoding="async"><span>Add image</span>
             </div>
             <h3>This Portfolio Website</h3>
-            <p>Used HTML, CSS, Javascript, Node.js(backend)</p>
+            <p>Built with HTML, CSS, JavaScript, and Three.js.</p>
           </a>
-          
         </div>
       </div>
     </section>
@@ -265,9 +270,9 @@
   </main>
 
   <footer class="footer"><span>© <span id="year"></span> Parv Grover</span><a href="#top">Back to top</a></footer>
-  <script src="script.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
-  <script src="avatar.js"></script>
+  <script src="script.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js" defer crossorigin="anonymous"></script>
+  <script src="Avatar.js" defer></script>
 </body>
 
 </html>

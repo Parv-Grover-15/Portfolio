@@ -91,21 +91,6 @@ ul {
   paint-order: stroke fill
 }
 
-
-
-
-
-.hero-year span {
-  width: 1.5em;
-  height: 1.5em;
-  display: grid;
-  place-items: center;
-  border: 2px solid var(--yellow);
-  border-radius: 50%;
-  color: var(--yellow);
-  line-height: 1
-}
-
 /* 3D folder: the stage gives depth, JS tilts the folder with the mouse */
 .stage {
   position: absolute;
@@ -431,28 +416,9 @@ h3 {
   line-height: 1
 }
 
-.photo {
-  aspect-ratio: 4/5;
-  background: var(--yellow);
-  border-radius: 20px;
-  border: 2px solid var(--black);
-  position: relative;
-  display: grid;
-  place-items: center;
-  overflow: hidden
-}
-
-.photo img {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
-  object-fit: cover
-}
-
 .facts li {
   padding: .7rem 0;
-  border-top: 1px solid var(--black)
+  border-top: 1px solid rgba(255, 255, 255, .22)
 }
 
 .facts b {
@@ -505,11 +471,11 @@ h3 {
   grid-template-columns: 1fr 1.4fr;
   gap: 2rem;
   padding: 1.6rem 0;
-  border-top: 1px solid var(--black)
+  border-top: 1px solid rgba(255, 255, 255, .22)
 }
 
 .rows>div:last-child {
-  border-bottom: 1px solid var(--black)
+  border-bottom: 1px solid rgba(255, 255, 255, .22)
 }
 
 .rows dt {
@@ -652,17 +618,6 @@ textarea {
     line-height: .9
   }
 
-  .hero-update {
-    display: none
-  }
-
-  .hero-year {
-    position: static;
-    align-self: flex-end;
-    margin: .8rem 0 1.4rem;
-    font-size: 1.4rem
-  }
-
   /* Moving band: sits at the bottom, edge to edge */
   .band {
     position: relative;
@@ -718,10 +673,6 @@ textarea {
 
   .two {
     gap: 2.5rem
-  }
-
-  .photo {
-    aspect-ratio: 1/1
   }
 
   .facts b {
